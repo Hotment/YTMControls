@@ -1,0 +1,148 @@
+#vc-ytm-player,
+#vc-ytm-player--disconnected,
+#vc-ytm-player--idle {
+    padding: 12px;
+    background: var(--background-secondary);
+    margin: 0;
+    border-bottom: 1px solid var(--background-modifier-accent);
+
+}
+
+.vc-ytm-button {
+    margin: 0 2px;
+    border-radius: 3px;
+    background: none;
+    color: var(--interactive-normal);
+    padding: 0;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.vc-ytm-button:hover {
+    color: var(--interactive-hover);
+    background-color: var(--background-modifier-selected);
+
+}
+
+.vc-ytm-button.active {
+    color: var(--bg-brand);
+
+}
+
+.vc-ytm-button-icon {
+    height: 24px;
+    width: 24px;
+
+}
+
+.vc-ytm-shuffle .vc-ytm-button-icon,
+
+.vc-ytm-repeat .vc-ytm-button-icon {
+    width: 22px;
+    height: 22px;
+
+}
+
+.vc-ytm-button-row {
+    justify-content: center;
+    align-items: center;
+    margin-top: 8px;
+
+}
+
+#vc-ytm-info-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+
+}
+
+#vc-ytm-image-wrapper {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+
+}
+
+#vc-ytm-album-image {
+    width: 100%;
+    height: 100%;
+    border-radius: 4px;
+    object-fit: cover;
+
+}
+
+#vc-ytm-album-image--placeholder {
+    width: 100%;
+    height: 100%;
+    border-radius: 4px;
+    background-color: var(--background-tertiary);
+
+}
+
+#vc-ytm-text {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    flex-shrink: 1;
+
+}
+
+.vc-ytm-title {
+    color: var(--header-primary);
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+}
+
+.vc-ytm-artist {
+    color: var(--header-secondary);
+    font-size: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+}
+
+#vc-ytm-progress-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    margin-top: 8px;
+
+}
+
+#vc-ytm-progress-bar > [class^="slider"] {
+    flex-grow: 1;
+
+}
+
+.vc-ytm-progress-time {
+    font-size: 12px;
+    font-family: var(--font-code);
+    color: var(--text-muted);
+    flex-shrink: 0;
+
+}
+
+.vc-ytm-repeat-1 {
+    font-size: 10px;
+    font-weight: 700;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--bg-brand);
+    line-height: 1;
+    pointer-events: none;
+
+}

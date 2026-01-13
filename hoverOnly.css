@@ -1,0 +1,25 @@
+.vc-ytm-button-row,
+#vc-ytm-progress-bar {
+    height: 0;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.2s;
+    margin-top: 0;
+    overflow: hidden;
+}
+
+#vc-ytm-player:hover .vc-ytm-button-row {
+    height: 32px;
+    opacity: 1;
+    pointer-events: auto;
+    margin-top: 8px;
+    transition-property: height, opacity, margin-top;
+}
+
+#vc-ytm-player:hover #vc-ytm-progress-bar {
+    height: auto;
+    opacity: 1;
+    pointer-events: auto;
+    margin-top: 8px;
+    transition-property: height, opacity, margin-top;
+}
